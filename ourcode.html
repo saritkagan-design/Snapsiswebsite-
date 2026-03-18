@@ -1,0 +1,100 @@
+<!-- our-code.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Code - Snapsis</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    /* Global Styles */
+    body {
+      margin: 0;
+      font-family: 'Nunito', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    /* Page Title */
+    h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+
+    /* Description */
+    .description {
+      font-size: 1.2rem;
+      color: #555;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+
+    /* Code Box */
+    .code-box {
+      background-color: #1e1e1e;
+      color: #d4d4d4;
+      font-family: 'Courier New', monospace;
+      text-align: left;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      overflow-x: auto;
+      max-height: 500px;
+    }
+
+    /* Optional: highlight code lines for better readability */
+    .code-box pre {
+      margin: 0;
+      white-space: pre-wrap; /* wraps long lines */
+      word-wrap: break-word;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Our Code</h1>
+    <p class="description">
+      This is the core code that powers Snapsis. It handles the database of loved ones, facial recognition, and the audio prompts for the patient.
+      You can view or copy the code below:
+    </p>
+
+    <div class="code-box">
+      <pre>
+// Example placeholder code
+// Replace this with your actual code
+
+function recognizeFace(image) {
+    // Compare image with database
+    let match = database.find(face => face.similarity(image) > 0.8);
+    if(match) {
+        playAudio("This is " + match.name);
+    } else {
+        console.log("No match found");
+    }
+}
+
+function playAudio(message) {
+    const audio = new Audio();
+    audio.text = message;
+    audio.play();
+}
+      </pre>
+    </div>
+  </div>
+
+</body>
+</html>
